@@ -1,131 +1,131 @@
 {
-  "updated_at": "2026-12-22T23:53:59+00:00",
+  "updated_at": "2026-12-23T23:46:38+00:00",
   "sources": {
     "https://iptv-org.github.io/iptv/countries/cn.m3u": {
       "ok": true,
-      "latency_ms": 31,
+      "latency_ms": 14,
       "detail": "valid M3U playlist (165 channels)",
-      "success_streak": 205,
+      "success_streak": 206,
       "failure_streak": 0,
-      "score": 99.84,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/countries/tw.m3u": {
-      "ok": true,
-      "latency_ms": 35,
-      "detail": "valid M3U playlist (32 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.83,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/countries/sg.m3u": {
-      "ok": true,
-      "latency_ms": 38,
-      "detail": "valid M3U playlist (11 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.81,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/countries/mo.m3u": {
-      "ok": true,
-      "latency_ms": 39,
-      "detail": "valid M3U playlist (7 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.81,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/categories/kids.m3u": {
-      "ok": true,
-      "latency_ms": 39,
-      "detail": "valid M3U playlist (463 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.81,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/countries/my.m3u": {
-      "ok": true,
-      "latency_ms": 49,
-      "detail": "valid M3U playlist (6 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.75,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/categories/movies.m3u": {
-      "ok": true,
-      "latency_ms": 47,
-      "detail": "valid M3U playlist (789 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.77,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/countries/hk.m3u": {
-      "ok": true,
-      "latency_ms": 53,
-      "detail": "valid M3U playlist (18 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.73,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/categories/sports.m3u": {
-      "ok": true,
-      "latency_ms": 45,
-      "detail": "valid M3U playlist (559 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.78,
-      "checked_at": "2026-12-22T23:53:59+00:00"
-    },
-    "https://iptv-org.github.io/iptv/categories/news.m3u": {
-      "ok": true,
-      "latency_ms": 51,
-      "detail": "valid M3U playlist (1093 channels)",
-      "success_streak": 203,
-      "failure_streak": 0,
-      "score": 99.75,
-      "checked_at": "2026-12-22T23:53:59+00:00"
+      "score": 99.93,
+      "checked_at": "2026-12-23T23:46:38+00:00"
     },
     "https://iptv-org.github.io/iptv/categories/entertainment.m3u": {
       "ok": true,
-      "latency_ms": 53,
-      "detail": "valid M3U playlist (933 channels)",
-      "success_streak": 203,
+      "latency_ms": 15,
+      "detail": "valid M3U playlist (926 channels)",
+      "success_streak": 204,
       "failure_streak": 0,
-      "score": 99.73,
-      "checked_at": "2026-12-22T23:53:59+00:00"
+      "score": 99.92,
+      "checked_at": "2026-12-23T23:46:38+00:00"
     },
-    "https://iptv-org.github.io/iptv/categories/music.m3u": {
+    "https://iptv-org.github.io/iptv/categories/sports.m3u": {
       "ok": true,
-      "latency_ms": 57,
-      "detail": "valid M3U playlist (775 channels)",
-      "success_streak": 203,
+      "latency_ms": 13,
+      "detail": "valid M3U playlist (547 channels)",
+      "success_streak": 204,
       "failure_streak": 0,
-      "score": 99.72,
-      "checked_at": "2026-12-22T23:53:59+00:00"
+      "score": 99.94,
+      "checked_at": "2026-12-23T23:46:38+00:00"
     },
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8": {
       "ok": true,
-      "latency_ms": 47,
+      "latency_ms": 15,
       "detail": "valid M3U playlist (2202 channels)",
-      "success_streak": 206,
+      "success_streak": 207,
       "failure_streak": 0,
-      "score": 99.77,
-      "checked_at": "2026-12-22T23:53:59+00:00"
+      "score": 99.92,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/countries/tw.m3u": {
+      "ok": true,
+      "latency_ms": 38,
+      "detail": "valid M3U playlist (32 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.81,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/countries/my.m3u": {
+      "ok": true,
+      "latency_ms": 37,
+      "detail": "valid M3U playlist (6 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.81,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/categories/kids.m3u": {
+      "ok": true,
+      "latency_ms": 41,
+      "detail": "valid M3U playlist (452 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.8,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/categories/movies.m3u": {
+      "ok": true,
+      "latency_ms": 40,
+      "detail": "valid M3U playlist (767 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.8,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/categories/music.m3u": {
+      "ok": true,
+      "latency_ms": 65,
+      "detail": "valid M3U playlist (772 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.67,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/countries/mo.m3u": {
+      "ok": true,
+      "latency_ms": 92,
+      "detail": "valid M3U playlist (6 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.54,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/categories/news.m3u": {
+      "ok": true,
+      "latency_ms": 93,
+      "detail": "valid M3U playlist (1088 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.53,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/countries/sg.m3u": {
+      "ok": true,
+      "latency_ms": 96,
+      "detail": "valid M3U playlist (11 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.52,
+      "checked_at": "2026-12-23T23:46:38+00:00"
+    },
+    "https://iptv-org.github.io/iptv/countries/hk.m3u": {
+      "ok": true,
+      "latency_ms": 102,
+      "detail": "valid M3U playlist (18 channels)",
+      "success_streak": 204,
+      "failure_streak": 0,
+      "score": 99.49,
+      "checked_at": "2026-12-23T23:46:38+00:00"
     },
     "https://worker-9dd4.onrender.com/guide.xml": {
       "ok": false,
-      "latency_ms": 162,
+      "latency_ms": 115,
       "detail": "HTTP Error 503: Service Unavailable",
       "success_streak": 0,
-      "failure_streak": 23,
+      "failure_streak": 24,
       "score": 0.0,
-      "checked_at": "2026-12-22T23:53:59+00:00"
+      "checked_at": "2026-12-23T23:46:38+00:00"
     }
   }
 }
